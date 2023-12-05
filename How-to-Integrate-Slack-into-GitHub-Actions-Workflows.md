@@ -5,7 +5,7 @@ Slack provides multiple ways to send notifications to your Organization Workspac
 In this tutorial, we will be creating an app under my GammaMatrix Slack account.
 
 **Dev Note** *You will need a working configuration file to integrate Slack messaging*
-- For an example please read my tutorial: [How to use GitHub Actions and PHPUnit for Continuous Integration Workflows](How-to-use-GitHub-Actions-and-PHPUnit-for-Continuous-Integration-Workflows.md)
+- For an example please read my tutorial: [How to use GitHub Actions and PHPUnit for Continuous Integration Workflows](How-to-use-GitHub-Actions-and-PHPUnit-for-Continuous-Integration-Workflows)
 
 
 We will then be using [**Slack Send GitHub Action** - Technique 2: Slack App](https://github.com/slackapi/slack-github-action#technique-2-slack-app) to send messages to the app.
