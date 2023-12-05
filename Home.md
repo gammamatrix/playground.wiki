@@ -58,5 +58,5 @@ Playground Test provides models and test cases to help in testing other Playgrou
 
 ## Tutorials
 
-- [How to use GitHub Actions and PHPUnit for Continuous Integration Workflows](How-to-use-GitHub-Actions-and-PHPUnit-for-Continuous-Integration-Workflows.md)
+- [How to use GitHub Actions and PHPUnit for Continuous Integration Workflows](How-to-use-GitHub-Actions-and-PHPUnit-for-Continuous-Integration-Workflows)
 - [How to Integrate Slack into GitHub Actions Workflows](How-to-Integrate-Slack-into-GitHub-Actions-Workflows)
