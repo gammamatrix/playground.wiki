@@ -14,7 +14,7 @@ GitHub Actions can be a little tricky to set up, so before you begin, it might b
 
 # Create your workflow configuration
 
-**DEV NOTE:** If you have no idea where to begin, go take a look at the GitHub Action Workflows for software libraries you use, they are publicly available. Regardless of the software language or application repository, there are many great examples out there with many Software Agnostic GitHub packages, such as [peaceiris/actions-gh-pages@v3](), which I use to commit test information to a separate branch in the repository called `testing/develop` for the code coverage reports and badges on the [README.md (for playground-matrix)](https://github.com/gammamatrix/playground-matrix).
+**DEV NOTE:** If you have no idea where to begin, go take a look at the GitHub Action Workflows for software libraries you use, they are publicly available. Regardless of the software language or application repository, there are many great examples out there with many Software agnostic GitHub packages, such as [peaceiris/actions-gh-pages@v3](), which I use to commit test information to a separate branch in the repository called `testing/develop` for the code coverage reports and badges on the [README.md (for playground-matrix)](https://github.com/gammamatrix/playground-matrix).
 - See the contents of the `playground-matrix` of the `testing/develop` branch at: https://github.com/gammamatrix/playground-matrix/tree/testing/develop
 -- never try to create a Pull Request on this branch. It gets updated by *peaceiris/actions-gh-pages* on builds.
 
