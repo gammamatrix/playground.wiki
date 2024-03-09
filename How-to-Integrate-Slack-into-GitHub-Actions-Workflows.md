@@ -162,7 +162,7 @@ Click the **New repository secret** button and set the value of the OAuth token 
 ```yml
 - name: "Slack notification: IN PROGRESS"
       id: slack
-      uses: slackapi/slack-github-action@v1.24.0
+      uses: slackapi/slack-github-action@v1.25.0
       with:
         channel-id: 'YOUR-CHANNEL-ID-FROM-YOUR-SLACK'
         payload: |
