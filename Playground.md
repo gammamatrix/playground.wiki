@@ -1,4 +1,4 @@
-# Home
+# Playground: A PHP package system using the Laravel Framework
 
 Welcome to the Playground Wiki!
 
