@@ -1,9 +1,3 @@
-# Playground: A PHP package system using the Laravel Framework
-
-Welcome to the Playground Wiki!
-
-This is the home page for all the Playground Wikis.
-
 Playground provides libraries and packages to produce user interfaces (UIs) that use Laravel packages for APIs and resources.
 
 The APIs and Resources utilize JSON, PHP, Redis and SQL that are meant to be consumed by UIs written in frameworks such as Angular, Blade, VueJS, React to name a few.
